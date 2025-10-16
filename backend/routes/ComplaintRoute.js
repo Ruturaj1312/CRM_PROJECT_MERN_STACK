@@ -116,8 +116,8 @@ router.get("/", async (req, res) => {
     // console.log("Built Mongo query:", query);
 
     //complaint find on the bases of query
-
-    // const allComplaint = await Complaint.find(query)
+      
+    // const allComplaint = await Complaint.find(query) 
     //   .populate("employee_id")
     //   .populate("customer_id")
     //   .skip(skip)

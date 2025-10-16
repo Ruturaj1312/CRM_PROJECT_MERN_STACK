@@ -1,12 +1,10 @@
 import axios from "axios";
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  // const [email, setEmail]= useState("")
-
   const [error, setError] = useState("");
 
   const navigate = useNavigate();
@@ -56,8 +54,12 @@ function Login() {
                     href="index.html"
                     class="logo d-flex align-items-center w-auto"
                   >
-                    <img src="/img/logo.png" alt="" />
-                    <span class="d-none d-lg-block">NiceAdmin</span>
+                    <img
+                      src="/viprasLog.png"
+                      alt="Vipras Logo"
+                      style={{width:"50px"}}
+                      className="me-2"
+                    />
                   </a>
                 </div>
                 {/* <!-- End Logo --> */}
@@ -128,7 +130,7 @@ function Login() {
                       <div class="col-12">
                         <p class="small mb-0">
                           Don't have account?{" "}
-                          <a href="pages-register.html">Create an account</a>
+                          <Link to={"/register"} href="pages-register.html">Create an account</Link>
                         </p>
                       </div>
                     </form>

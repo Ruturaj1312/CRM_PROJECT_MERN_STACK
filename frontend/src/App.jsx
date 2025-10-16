@@ -15,6 +15,7 @@ import QuotationPrint from "./component/user/quotation/QuotationPrint";
 import AmcContracts from "./component/user/amc/AmcContracts";
 import Add_Amc from "./component/user/amc/Add_Amc";
 import AmcContractPrint from "./component/user/amc/AmcContractPrint";
+import Register from "./component/Register";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
 
           <Route
             path="/"
@@ -113,7 +115,10 @@ function App() {
               element={<AmcContracts></AmcContracts>}
             ></Route>
             <Route path="/amc/add-amc" element={<Add_Amc></Add_Amc>}></Route>
-            <Route path="/amc/add-amc/:id" element={<Add_Amc></Add_Amc>}></Route>
+            <Route
+              path="/amc/add-amc/:id"
+              element={<Add_Amc></Add_Amc>}
+            ></Route>
             <Route
               path="/amc/amc_print/:id"
               element={<AmcContractPrint></AmcContractPrint>}
